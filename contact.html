@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | My Portfolio</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>My Portfolio</h1>
+
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="active" aria-current="page">Contact</a>
+      </nav>
+    </header>
+    <main>
+      <div class="contact-heading">
+        <h2>Contact Me</h2>
+        <p>Let's connect and build something together!</p>
+      </div>
+      <div class="contact-container">
+        <section class="contact-info">
+          <h3>Get in Touch</h3>
+          <ul>
+            <li>
+              <img class="contact-icon" src="./images/icons/mail.svg" alt="" />
+              Email:
+              <a href="mailto:mailtoswagatika31@gmail.com"
+                >mailtoswagatika31@gmail.com</a
+              >
+            </li>
+
+            <li>
+              <img
+                class="contact-icon"
+                src="./images/icons/phone.svg"
+                alt=""
+              />Phone: (0) 727655622
+            </li>
+            <li>
+              <img
+                class="contact-icon"
+                src="./images/icons/linkedin.svg"
+                alt=""
+              />
+              LinkedIn:
+              <a
+                href="https://www.linkedin.com/in/swagatika-panigrahi-ab9548150/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View Profile
+              </a>
+            </li>
+
+            <li>
+              <img
+                class="contact-icon"
+                src="./images/icons/github.svg"
+                alt=""
+              />
+              GitHub:
+              <a
+                href="https://github.com/Swagatika-P"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View Profile
+              </a>
+            </li>
+          </ul>
+          <img
+            class="contact-image"
+            src="./images/contact-image.png"
+            alt="Smartphone surrounded by communication icons"
+          />
+        </section>
+        <form
+          class="contact-form"
+          action="mailto:mailtoswagatika31@gmail.com"
+          method="post"
+          enctype="text/plain"
+        >
+          <h3>Send a Message</h3>
+          <div class="form-group">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+          </div>
+          <button type="submit" class="button">Send Message</button>
+          <p class="form-note">
+            <span class="info-icon" aria-hidden="true">ⓘ</span>
+            This form opens your email application. I look forward to hearing
+            from you!
+          </p>
+        </form>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <p>© 2026 Swagatika Panigrahi. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
